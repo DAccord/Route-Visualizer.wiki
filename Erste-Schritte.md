@@ -7,3 +7,7 @@ Hiermit speicherst du die Karte als Bild auf deiner Festplatte. Verschiedene For
 
 ### Karte &ndash; Ebenen einzeln speichern
 Mit diesem Menüpunkt werden die einzelnen Ebenen der Karte als separate png-Datei gespeichert. Wahlweise können die einzelnen Routen ebenso in separaten Dateien gespeichert oder in einer Datei zusammengefasst werden. Die Ebenen können in einem Bildbearbeitungsprogramm geladen und nachbearbeitet werden.
+
+***
+
+Weiter geht es [hier](https://github.com/DAccord/Route-Visualizer/wiki/Der-Route-Visualizer-Tab)
