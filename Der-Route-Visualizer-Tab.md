@@ -12,3 +12,7 @@ Im Dropdown-Menü "Zoom" musst du die gewünschte Zoom-Stufe einstellen. Die Aus
 
 ## Zusätzliche Kacheln
 Route Visualizer analysiert die importierten kml-Dateien um die zu zeichnenden Kacheln zu bestimmen. Möchtest du weiter außen liegende Kacheln auch noch zeichnen, verwende die entsprechenden Input-Felder. Das ist zum Beispiel nützlich wenn ein ganzes Land auf der Karte dargestellt werden soll, auch wenn die Routen nur in einem kleinen Bereich liegen.
+
+***
+
+Weiter geht es [hier](https://github.com/DAccord/Route-Visualizer/wiki/Der-Ebenen-Tab)
