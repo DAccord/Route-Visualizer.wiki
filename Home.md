@@ -1,1 +1,3 @@
-http://htmlpreview.github.io/?https://github.com/DAccord/Route-Visualizer/blob/master/Route%20Visualizer/Help/Images/Fehler.png
+**Willkommen im Wiki!**
+
+Hier findest du Hilfe zur Verwendung von *Route Visualizer*. Am besten, du startest hier.
