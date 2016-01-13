@@ -1,4 +1,3 @@
-# Erste Schritte
 ## Das Menü
 ### Karte &ndash; Vorschau aktualisieren
 Erzeugt eine Karte mit den gewählten Routen. In Blau wird ein Raster über die Karte gelegt das die Kachel-Größe anzeigt. Außerdem wird in jede Kachel der Zeilen- (R) und Spaltenindex (C) geschrieben.
