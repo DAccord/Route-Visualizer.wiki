@@ -1,5 +1,3 @@
-# Der Route Visualizer-Tab
-
 Hier findet die Hauptarbeit des Programmes statt.
 
 ## Route
