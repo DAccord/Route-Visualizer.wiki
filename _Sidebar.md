@@ -8,4 +8,4 @@
 [Fragen und Antworten](https://github.com/DAccord/Route-Visualizer/wiki/Fragen-und-Antworten)
 [Systemvoraussetzungen](https://github.com/DAccord/Route-Visualizer/wiki/Systemvoraussetzungen)
 ***
-[Eigene Kacheln erzeugen](https://github.com/DAccord/Route-Visualizer/wiki/Eigene-Tiles-erzeugen)
+[Eigene Kacheln erzeugen](https://github.com/DAccord/Route-Visualizer/wiki/Eigene-Kacheln-erzeugen)
