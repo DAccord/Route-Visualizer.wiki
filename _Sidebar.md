@@ -6,3 +6,4 @@
 ***
 [Fehlerbehandlung](https://github.com/DAccord/Route-Visualizer/wiki/Ein-Fehler-ist-aufgetreten)  
 [Fragen und Antworten](https://github.com/DAccord/Route-Visualizer/wiki/Fragen-und-Antworten)
+[Systemvoraussetzungen](https://github.com/DAccord/Route-Visualizer/wiki/Systemvoraussetzungen)
