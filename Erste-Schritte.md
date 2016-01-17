@@ -9,7 +9,7 @@ Hiermit speicherst du die Karte als Bild auf deiner Festplatte. Verschiedene For
 Mit diesem Menüpunkt werden die einzelnen Ebenen der Karte als separate png-Datei gespeichert. Wahlweise können die einzelnen Routen ebenso in separaten Dateien gespeichert oder in einer Datei zusammengefasst werden. Die Ebenen können in einem Bildbearbeitungsprogramm geladen und nachbearbeitet werden.
 
 ## Größen ändern
-Ihr könnt die Proportionen der einzelnen Bereiche innerhalb des Progrmamfensters ändern. Fahrt dazu mit der Maus auf einen in den folgenden Bildern rot markierten Bereich bis er sich zu einem Doppelpfeil verändert. Klicken, halten und Maus bewegen ändert die Größe des Bereichs.  
+Ihr könnt die Proportionen der einzelnen Bereiche innerhalb des Progrmamfensters ändern. Fahrt dazu mit der Maus auf einen in den folgenden Bildern rot markierten Bereich bis er sich zu einem Doppelpfeil verändert. Klicken, halten und Maus bewegen ändert die Größe der betroffenen Bereiche.  
 ![Screenshot](https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/ChangeSize_1.png)  
 ![Screenshot](https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/ChangeSize_2.png)
 
