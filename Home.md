@@ -1,3 +1,3 @@
 Hier findest du Hilfe zur Verwendung von *Route Visualizer*.
 
-Am besten, du startest [hier](https://github.com/DAccord/Route-Visualizer/wiki/Erste-Schritte).
+Auf der rechten Seite findest du ein Inhaltsverzeichnis. Starte am besten mit den [Ersten Schritten](https://github.com/DAccord/Route-Visualizer/wiki/Erste-Schritte).
