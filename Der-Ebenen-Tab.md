@@ -2,10 +2,10 @@ In diesem Fenster werden zwei Tabellen angezeigt. Die Ebenen in der oberen, die 
 
 Eine Ebene ist eine Überkategorie um die Kacheln einzusortieren. Um Kacheln zu erstellen, wird ein Gitter über die Weltkarte gelegt und dann an den Linien zerteilt. Es entstehen so kleine Ausschnitte der Karte, die über die Zeilen- und Spaltennummer identifiziert werden können. Je detailreicher die Karte, desto feiner muss das Gitter sein.
 
-Ebenen könnten z. B. "Relief" oder "Wasser" sein. Die entsprechenden Kacheln werden dann von Route Visualizer zusammengesetzt, um das Bild der Karte darzustellen. Dabei wird mit der Ebene angefangen, die den niedrigsten Sortierindex hat. Diese bildet also den Hintergrund. Alle anderen Ebenen (auch die Routen werden als Ebene behandelt) werden darüber gezeichnet.
+Ebenen könnten z. B. "Relief" oder "Wasser" sein. Die entsprechenden Kacheln werden dann von *Route Visualizer* zusammengesetzt, um das Bild der Karte darzustellen. Dabei wird mit der Ebene angefangen, die den niedrigsten Sortierindex hat. Diese bildet also den Hintergrund. Alle anderen Ebenen (auch die Routen werden als Ebene behandelt) werden darüber gezeichnet.
 
 ## Kacheln von maps-for-free.com herunterladen
-Eine Quelle von Kacheln, die problemlos in Route Visualizer verwendet werden können, ist [maps-for-free.com](http://www.maps-for-free.com). Folge dieser Anleitung, um diese Kacheln zu verwenden. Hier wird exemplarisch gezeigt wie die Relief-Kacheln in Zoomstufe fünf heruntergeladen und in *Route Visualizer* verwendet werden können. Die anderen Kacheln können nach dem gleichen Schema eingefügt werden.
+Eine Quelle von Kacheln, die problemlos in *Route Visualizer* verwendet werden können, ist [maps-for-free.com](http://www.maps-for-free.com). Folge dieser Anleitung, um diese Kacheln zu verwenden. Hier wird exemplarisch gezeigt wie die Relief-Kacheln in Zoomstufe fünf heruntergeladen und in *Route Visualizer* verwendet werden können. Die anderen Kacheln können nach dem gleichen Schema eingefügt werden.
 
 Gehe auf die Interseite [maps-for-free.com](http://www.maps-for-free.com). Klicke dort auf "Imprint/Tutorial". In der Kopfzeile des neu erschienenen Fensters klicke auf Download. Dort steht: "All relief maps and layers can be downloaded using the following URL pattern: http://maps-for-free.com/zips/relief02.tgz". Wir möchten die Relief-Kacheln in Zoomstufe fünf herunterladen. Das bedeutet wir gehen auf die Internetseite http://maps-for-free.com/zips/relief05.tgz. Nun sollte der Download starten.
 
