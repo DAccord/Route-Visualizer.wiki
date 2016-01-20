@@ -4,4 +4,4 @@ Auf der rechten Seite findest du ein Inhaltsverzeichnis. Starte am besten mit de
 
 ***
 
-Unfortunately the Wiki is only available in German. You can find the english readme file [here](https://github.com/DAccord/Route-Visualizer/blob/master/README_EN.md).
+Unfortunately the Wiki is mainly only available in German. You can find the english readme file [here](https://github.com/DAccord/Route-Visualizer/blob/master/README_EN.md). How to add tiles to *Route Visualizer* is described [here](https://github.com/DAccord/Route-Visualizer/wiki/The-Layers-Tab).
