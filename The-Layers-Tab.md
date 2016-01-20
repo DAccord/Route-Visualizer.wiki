@@ -4,7 +4,7 @@ Tiles are sorted into layers. To produce tiles a layer is put over the world's m
 
 Layers could be e.g. "Relief" or "Water". The tiles will then be put together by *Route Visualizer* to create the image of the map. The layer with the lowest sort index will be drawn first, it acts as the background. All other layers (including the routes, which are treated internally as layers as well) are drawn on top of it.
 
-## Download tiles from maps-for-free.com
+## Download Tiles From maps-for-free.com
 A source of tiles which can be used within *Route Visualizer* is [maps-for-free.com](http://www.maps-for-free.com). In this section, we will download relief tiles at zoom level 5 to use them in *Route Visualizer*. The other tiles from [maps-for-free.com](http://www.maps-for-free.com) can be included following the same procedure.
 
 On the website [maps-for-free.com](http://www.maps-for-free.com) click on "Imprint/Tutorial". In the header of the new window it you will find the "Download" section, click on it. There it says: "All relief maps and layers can be downloaded using the following URL pattern: http://maps-for-free.com/zips/relief02.tgz". We want to download the relief tiles with zoom level 5, so we visit the website http://maps-for-free.com/zips/relief05.tgz. The download should start immediately.
