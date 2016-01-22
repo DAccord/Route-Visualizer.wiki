@@ -1,12 +1,12 @@
 ## Das Menü
 ### Karte &ndash; Vorschau aktualisieren
-Erzeugt eine Karte mit den gewählten Routen. In Blau wird ein Raster über die Karte gelegt das die Kachel-Größe anzeigt. Außerdem wird in jede Kachel der Zeilen- (R) und Spaltenindex (C) geschrieben.
+Erzeugt eine Vorschau der Karte mit den gewählten Routen. In Blau wird ein Raster über die Karte gelegt das die Kachel-Größe anzeigt. Außerdem wird in jede Kachel der Zeilen- (R) und Spaltenindex (C) geschrieben.
 
 ### Karte &ndash; Als Bild Speichern
 Hiermit speicherst du die Karte als Bild auf deiner Festplatte. Verschiedene Formate (bmp, gif, jpeg, png, tiff) stehen zur Auswahl.
 
 ### Karte &ndash; Ebenen einzeln speichern
-Mit diesem Menüpunkt werden die einzelnen Ebenen der Karte als separate png-Datei gespeichert. Wahlweise können die einzelnen Routen ebenso in separaten Dateien gespeichert oder in einer Datei zusammengefasst werden. Die Ebenen können in einem Bildbearbeitungsprogramm geladen und nachbearbeitet werden.
+Mit diesem Menüpunkt werden die einzelnen Ebenen der Karte als separate png-Datei gespeichert. Wahlweise können die einzelnen Routen ebenso in separaten Dateien gespeichert oder in einer Datei zusammengefasst werden. Die entstandenen Dateien können in einem Bildbearbeitungsprogramm geladen und nachbearbeitet werden.
 
 ## Größen ändern
 Ihr könnt die Proportionen der einzelnen Bereiche innerhalb des Progrmamfensters ändern. Fahrt dazu mit der Maus auf einen in den folgenden Bildern rot markierten Bereich bis er sich zu einem Doppelpfeil verändert. Klicken, halten und Maus bewegen ändert die Größe der betroffenen Bereiche.  
