@@ -2,7 +2,7 @@ Starting with version 0.3.0.0-beta, *Route Visualizer* releases are available in
 
 ## Route_Visualizer_SFX.exe
 Downloading this file is recommended for all user, because the handling is easiest with it.  
-Download the file and move it to an own directory (e.g. <tt>Route Visualizer</tt>). Make a double click on the file <tt>Route_Visualizer_SFX.exe</tt> and confirm the dialog with a click on "Extract". The file gets extracted now. After completion <tt>Route_Visualizer_SFX.exe</tt> can be deleted. Double clicking on <tt>Route Visualizer.exe</tt> starts *Route Visualizer*.
+Download the file and double click it. Confirm the dialog with a click on "Extract" without changing the path. The file gets extracted now, resulting in a new folder <tt>Route Visualizer</tt>, containing the file <tt>Route Visualizer.exe</tt> which starts *Route Visualizer*. <tt>Route_Visualizer_SFX.exe</tt> can be deleted.
 
 ## Route_Visualizer.zip
 Only for advanced users.  
