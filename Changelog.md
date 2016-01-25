@@ -1,3 +1,15 @@
+##v0.3.0-beta
+* Neue Funktionen:
+  * Zoom-Assistent
+  * Drag and Drop für Routen-Dateien
+  * *Route Visualizer* auch in Englisch verfügbar
+  * Anstelle von zusätzlichen Kacheln können die Kacheln jetzt auch absolut angegeben werden.
+* Bug-Fixes:
+  * Zeilen können nun aus der Ebenen- und Zoom-Tabelle gelöscht werden.
+  * Es wird vor dem Importieren von Koordinaten überprüft, ob die Datei vorhanden ist.
+
+Diese Version schließt folgende Issues: #2, #7, #13, #18, #19, #21
+
 ## [v0.2.0-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.2.0-beta)
 * Neue Funktionen:
   * gpx-Import: Koordinaten können nun auch aus gpx-Dateien importiert werden.
