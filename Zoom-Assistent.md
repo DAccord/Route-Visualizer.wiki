@@ -1,0 +1,7 @@
+Um die Eingabe der verschiedenen Zoomstufen zu vereinfachen, gibt es den Zoom-Assistenten.
+
+Um ihn zu öffnen, wechsle in den Ebenen-Tab. Wähle nun in der Ebenen-Tabelle die Ebene, zu der du eine Zoomstufe hinzufügen möchtest. Klicke dann auf den Ebenen-Menüpunkt und dort auf den Zoom-Assistenten. Es öffnet sich ein Fenster, in dem du eine Kachel-Datei der entsprechenden Zoom-Stufe auswählen musst (die Zeile und Spalte ist egal, du solltest sie dir aber merken). Bestätige den Dialog mit OK.  
+Es öffnet sich ein zweites Fenster, wo du den Zoom-Wert eingeben musst. Bestätige wieder mit OK.  
+Nun wurde der Kacheln/Zoomwerte-Tabelle eine Zeile hinzugefügt. Allerdings muss der Pfad noch angepasst werden. Ersetze die Zahl, die den Zoom-Wert angibt durch {Z}, die Zahl, die den Zeilenindex angibt, durch {R} und die Zahl, die den Spaltenindex angibt, durch {C}.
+  
+Beispiel: Wir haben die Kachel mit Zoom-Wert 9, Spaltenindex 4 und Zeilenindex 5 ausgewählt. Der entstandene Pfad ist <tt>C:\Users\UserName\Desktop\Tiles\admin09\z9\row5\9_4-5.gif</tt>. Wir müssen nun den Zoom-Wert 9 durch {Z} ersetzen. Erhalten also <tt>C:\Users\UserName\Desktop\Tiles\admin0{Z}\z{Z}\row5\{Z}_4-5.gif</tt>. Nun ersetzen wir den Spaltenindex 4 durch {C} und erhalten <tt>C:\Users\UserName\Desktop\Tiles\admin0{Z}\z{Z}\row5\{Z}_{C}-5.gif</tt>. Schlussendlich muss noch der Zeilenindex 5 durch {R} ersetzt werden. Das ergibt <tt>C:\Users\UserName\Desktop\Tiles\admin0{Z}\z{Z}\row{R}\{Z}_{C}-{R}.gif</tt>.

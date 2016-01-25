@@ -1,0 +1,7 @@
+The "Zoom Wizard" helps to enter the different zoom rows into the table.
+
+To open it, go to the Layers tab. In the Layers table, select the layer to which you want to add a zoom row. Then click on the menu item Layers and then on Zoom Wizard. A window pops up where you have to select a tile of the corresponding zoom value (the row and column index does not matter, but you should remember them). Confirm with OK.  
+A new window pops up where you have to enter the zoom value. Again, confirm by clicking OK.  
+By doing that, a row was added to the Tiles/Zoom Values table. However, the path has to be adapted. Replace the zoom value number by {Z}, the row index number by {R} and the column index number by {C}.
+
+Example: We have selected the tile with zoom value 9, column index 4 and row index 5. The resulting path is <tt>C:\Users\UserName\Desktop\Tiles\admin09\z9\row5\9_4-5.gif</tt>. Now we have to replace the zoom value 9 by {Z}, resulting in <tt>C:\Users\UserName\Desktop\Tiles\admin0{Z}\z{Z}\row5\{Z}_4-5.gif</tt>. Now we have to replace the column index 4 by {C} and get <tt>C:\Users\UserName\Desktop\Tiles\admin0{Z}\z{Z}\row5\{Z}_{C}-5.gif</tt>. Finally the row index 5 has to be replaced by {R}, leading to <tt>C:\Users\UserName\Desktop\Tiles\admin0{Z}\z{Z}\row{R}\{Z}_{C}-{R}.gif</tt>.
