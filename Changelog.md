@@ -8,7 +8,7 @@
   * Zeilen können nun aus der Ebenen- und Zoom-Tabelle gelöscht werden.
   * Es wird vor dem Importieren von Koordinaten überprüft, ob die Datei vorhanden ist.
 
-Diese Version schließt folgende Issues: #2, #7, #13, #18, #19, #21
+Diese Version schließt folgende Issues: #2, #7, #13, #18, #19, #21.
 
 ## [v0.2.0-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.2.0-beta)
 * Neue Funktionen:
