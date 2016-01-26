@@ -166,3 +166,7 @@ Eigentlich könnte hier noch der Pfad angepasst werden, z. B. zu <tt>C:\Users\Us
 
 ## Kacheln anderer Quellen
 Wenn ihr Kacheln anderer Quellen habt, könnt ihr diese auch in *Route Visualizer* verwenden, wenn ihr das Benennungsschema erkennt. Dieses müsst ihr dann in der Pfad-Spalte der Kachel-Tabelle angeben.
+
+## Relative Pfadangaben
+Es können auch relative Pfade zur Angabe der Kacheln verwendet werden.  
+Beispiel: Wenn die Datei <tt>Route Visualizer.exe</tt> im Ordner <tt>C:\Users\UserName\Desktop\Route Visualizer</tt> liegt, die Kacheln in <tt>C:\Users\UserName\Desktop\Route Visualizer\Tiles</tt> kann für die Pfadangabe <tt>Tiles\...</tt> verwendet werden (die ... stehen für die Auslassungen für weitere Unterordner und den Dateinamen, die natürlich trotzdem noch benötigt werden).
