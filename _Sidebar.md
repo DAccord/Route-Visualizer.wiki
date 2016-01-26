@@ -21,4 +21,6 @@
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Changelog_EN">Changelog</a>
 ***
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Eigene-Kacheln-erzeugen">Eigene Kacheln erzeugen</a> | 
-<a href="https://github.com/DAccord/Route-Visualizer/wiki/Create-Own-Tiles">Create Own Tiles</a>
+<a href="https://github.com/DAccord/Route-Visualizer/wiki/Create-Own-Tiles">Create Own Tiles</a>  
+<a href="https://github.com/DAccord/Route-Visualizer/wiki/Installation">Installation</a> | 
+<a href="https://github.com/DAccord/Route-Visualizer/wiki/Installation_EN">Installation EN</a>
