@@ -169,4 +169,4 @@ Wenn ihr Kacheln anderer Quellen habt, könnt ihr diese auch in *Route Visualize
 
 ## Relative Pfadangaben
 Es können auch relative Pfade zur Angabe der Kacheln verwendet werden.  
-Beispiel: Wenn die Datei <tt>Route Visualizer.exe</tt> im Ordner <tt>C:\Users\UserName\Desktop\Route Visualizer</tt> liegt, die Kacheln in <tt>C:\Users\UserName\Desktop\Route Visualizer\Tiles</tt> kann für die Pfadangabe <tt>Tiles\...</tt> verwendet werden (die ... stehen für die Auslassungen für weitere Unterordner und den Dateinamen, die natürlich trotzdem noch benötigt werden).
+Beispiel: Wenn die Datei <tt>Route Visualizer.exe</tt> im Ordner <tt>C:\Users\UserName\Desktop\Route Visualizer</tt> liegt, die Kacheln in <tt>C:\Users\UserName\Desktop\Route Visualizer\Tiles</tt> kann für die Pfadangabe <tt>Tiles\\...</tt> verwendet werden (die ... stehen für die Auslassungen für weitere Unterordner und den Dateinamen, die natürlich trotzdem noch benötigt werden).
