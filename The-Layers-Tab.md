@@ -166,3 +166,7 @@ Actually the path could be changed a bit here, e.g. to <tt>C:\Users\UserName\Til
 
 ## Tiles From Other Sources
 You can of course use tiles from other sources in *Route Visualizer* as long as you can find the naming scheme. This has to be put into the path column of the tile table then.
+
+## Relative Paths
+You can also use relative paths to define the paths to the tiles.  
+Example: The file <tt>Route Visualizer.exe</tt> is in the directory <tt>C:\Users\UserName\Desktop\Route Visualizer</tt>, the tiles in the directory <tt>C:\Users\UserName\Desktop\Route Visualizer\Tiles</tt>. Then the path to the tiles can be <tt>Tiles\\...</tt> (the dots have to be replaced by further subfolders and/or the file name, which, of course, is still needed).
