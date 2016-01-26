@@ -16,6 +16,10 @@ Eine weitere wichtige Eigenschaft ist die Kachel-Größe in Pixeln. Diese finden
 
 Jetzt müssen wir *Route Visualizer* mitteilen, wo er die Kacheln finden kann. Startet dazu *Route Visualizer* und geht in den Ebenen-Tab. Am besten fügen wir eine neue Ebene hinzu. Dazu klickt in die letzte Zeile der Ebenen-Tabelle und gebt einen neuen Namen ein, z. B. "Relief". Beim Sortierindex solltet ihr eine möglichst niedrige Zahl verwenden, da eine Reliefkarte den Hintergrund der Karte darstellt. Wasser oder Straßen sollen auf die Reliefkarte gezeichnet werden, deshalb sollten diese dann eine höhere Nummer haben als die Relief-Ebene. Verwendet also z. B. 0 als Sortierindex.
 
+***
+Ab Version 0.3.0-beta gibt es den Zoom-Assistenten, der hilft, die nun folgenden Eintragungen durchzuführen. Natürlich könnt ihr auch weiter manuell arbeiten. Die Anleitung zum Zoom-Assistenen findet ihr [hier](https://github.com/DAccord/Route-Visualizer/wiki/Zoom-Assistent).
+***
+
 Jetzt müssen wir in der Kachel-Tabelle die Felder ausfüllen. Klickt dazu wieder in die letzte Zeile der Kachel-Tabelle. Das füllt automatisch die Ebenen-Spalte aus. Dort sollte jetzt der vorher eingegebene Name der Ebene stehen. Wenn nicht, wählt in der Ebenen-Tabelle die neu erstellte Ebene aus.
 
 Der Zoomwert der heruntergeladenen Kacheln ist fünf, wir geben also in die zweite Spalte 5 ein. Die Kachel-Breite und -Höhe, wir erinnern uns, sind jeweils 256.  
