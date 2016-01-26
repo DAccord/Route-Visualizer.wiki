@@ -16,6 +16,10 @@ Another important property is the tile size in pixels. We can find it by right c
 
 Now we have to tell *Route Visualizer* where to look for the tiles. Start *Route Visualizer* and select the Layers tab. Let's add a new layer to keep everything tidy. To do so, click in the last row of the layer table and enter a name, e.g. "Relief". Enter a relatively low number at the sort index, because the relief tiles act as the background for the map. Water or street tiles have to be drawn on top of the relief map, they should have a higher sort index then. I choose 0 for the relief sort index.
 
+***
+Starting with version 0.3.0-beta the zoom wizard helps to perform the following entries. Of course, you can enter the values manually as well. The explanation how to work with the zoom wizard can be found [here](https://github.com/DAccord/Route-Visualizer/wiki/Zoom-Wizard).
+***
+
 Now we have to fill in the tiles table. Again, click in the last row. This enters "Relief" automatically in the layer column. If this is not the case, select the row "Relief" in the upper table first and try it again.
 
 We downloaded tiles for the zoom level of five, so we enter 5 in the second column. Tile width and height are both 256.  
@@ -27,7 +31,7 @@ Now you can download and add further tiles. The tables in the layers tab will ge
 <table>
 	<tr>
 		<th>Name</th>
-		<th>Sortierindex</th>
+		<th>Sort Index</th>
 	</tr>
 	<tr>
 		<td>Admin</td>
@@ -81,11 +85,11 @@ Now you can download and add further tiles. The tables in the layers tab will ge
 When selecting the relief layer in the upper table, the tile table looks like that:
 <table>
 	<tr>
-		<th>Ebene</th>
+		<th>Layer</th>
 		<th>Zoom</th>
-		<th>Tile-Breite</th>
-		<th>Tile-Höhe</th>
-		<th>Pfad</th>
+		<th>Tile Width</th>
+		<th>Tile Height</th>
+		<th>Path</th>
 	</tr>
 	<tr>
 		<td>Relief</td>
