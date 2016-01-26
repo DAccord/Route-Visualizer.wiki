@@ -6,6 +6,8 @@
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/The-Route-Visualizer-Tab">The Route Visualizer Tab</a>  
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Der-Ebenen-Tab">Der Ebenen-Tab</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/The-Layers-Tab">The Layers Tab</a>  
+<a href="https://github.com/DAccord/Route-Visualizer/wiki/Zoom-Assistent">Zoom-Assistent</a> | 
+<a href="https://github.com/DAccord/Route-Visualizer/wiki/Zoom-Wizard">Zoom Wizard</a>  
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Routen-Tabelle-bearbeiten">Routen-Tabelle bearbeiten</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Edit-Route-Table">Edit the Route Table</a>
 ***
