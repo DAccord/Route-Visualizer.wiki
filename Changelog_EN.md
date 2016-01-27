@@ -8,7 +8,7 @@
   * Rows can be deleted from the layer and zoom table now.
   * Before importing coordinates, it is checked if the file exists.
 
-This release closes the following issues: #2, #7, #13, #18, #19, #21.
+This release closes the following issues: #2, #7, #13, #18, #19, #21, #23, #24.
 
 ## [v0.2.0-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.2.0-beta)
 * New Featues:
