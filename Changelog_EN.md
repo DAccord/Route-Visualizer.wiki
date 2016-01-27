@@ -1,4 +1,4 @@
-## v0.3.0-beta
+## [v0.3.0-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.3.0-beta)
 * New Features:
   * Zoom Wizard
   * Drag and Drop for route files
