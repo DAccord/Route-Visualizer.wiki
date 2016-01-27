@@ -4,7 +4,7 @@
 Der Download dieser Datei wird für alle Anwender empfohlen, da der Umgang damit am einfachsten ist.  
 Downloade die Datei und klicke doppelt darauf. Bestätige den Dialog mit einem Klick auf "Extract". Jetzt wird die Datei entpackt, dabei entsteht der Ordner <tt>Route Visualizer</tt>. Darin findet ihr die Datei <tt>Route Visualizer.exe</tt> mit der ihr *Route Visualizer* starten könnt. <tt>Route_Visualizer_SFX.exe</tt> kann gelöscht werden.
 
-## Route_Visualizer.zip
+## Route_Visualizer_Zipped.zip
 Nur für fortgeschrittene Benutzer. Diese <tt>zip</tt>-Datei enthält die selben Daten wie das selbstenpackende Archiv <tt>Route_Visualizer_SFX.exe</tt>, muss allerdings manuell entpackt werden.
 
 ## Source code (zip) und Source code (tar)
