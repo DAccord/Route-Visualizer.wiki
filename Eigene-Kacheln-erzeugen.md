@@ -19,7 +19,8 @@ Installation navigieren, üblicherweise <tt>C:\Program Files\PostgreSQL\9.5\bin<
 Dort <tt>createuser -U postgres gisuser</tt> eingeben und Bestätigung mit Enter. Wenn nach dem Passwort gefragt wird, das Passwort aus Schritt 1 eingeben. Während der Eingabe des Passworts werden keine Zeichen angezeigt.  
 <tt>createdb -U postgres -E UTF8 -O gisuser gis</tt> und Bestätigung mit Enter.  
 <tt>createlang -U postgres plpgsql gis</tt> und Bestätigung mit Enter.  
-Im pgAdmin-Programm sollte (evtl. neu starten) nun eine zweite Datenbank mit dem Namen gis vorhanden sein, sowie ein Benutzer mit Namen gisuser angelegt worden sein.
+Im pgAdmin-Programm sollte (evtl. neu starten) nun eine zweite Datenbank mit dem Namen gis vorhanden sein, sowie ein Benutzer mit Namen gisuser angelegt worden sein.  
+Wieder mit Rechtsklick und Verbinden den Server starten.
 5. Das gezippte osm2pgsql-Paket [herunterladen](https://vanguard.houghtonassociates.com/browse/OSM-OSM2PSQL-95/artifact) und das ganze Entpacken.
 6. Daten von OSM im <tt>.osm.pbf</tt>-Format herunterladen, z. B. von [geofabrik](http://download.geofabrik.de/).  
 Zum Testen erst mal eine kleinere Region wählen, z. B. [Österreich](http://download.geofabrik.de/europe/austria.html).
