@@ -27,8 +27,8 @@ Zum Testen erst mal eine kleinere Region wählen, z. B. [Österreich](http://dow
 7. Eine Eingabeaufforderung starten und mittels <tt>cd "Pfad"</tt> in den Pfad navigieren, wo die Datei <tt>osm2pgsql</tt> liegt (heruntergeladen bei Schritt 5).
 8. Die OSM-Daten in die Datenbank importieren:  
 <tt>osm2pgsql -s -U postgres -d gis PfadZurOSMPBFDatei --port 5432 --host localhost -W -S PfadZumStyleFile</tt>  
-Den Pfad zur osm.pbf.-Datei am besten in Anführungszeichen schreiben, um Probleme mit Leerzeichen zu verhindern. Der Pfad zum Style-File ist der gleiche Pfad wo auch die <tt>osm2pgsql.exe</tt>-Datei liegt. Eingefüllt schaut das ganze dann zum Beispiel so aus:  
-<tt>osm2pgsql -s -U postgres -d gis "C:\Users\UserName\austria-lates.osm.pbf" --port 5432 --host localhost -W -S "C:\Users\UserName\cygwin-package\default.style"</tt>  
+Den Pfad zur osm.pbf.-Datei am besten in Anführungszeichen schreiben, um Probleme mit Leerzeichen zu verhindern. Der Pfad zum Style-File ist der gleiche Pfad wo auch die <tt>osm2pgsql.exe</tt>-Datei liegt plus dem Dateinamen <tt>default.style</tt>. Eingefüllt schaut das ganze dann zum Beispiel so aus:  
+<tt>osm2pgsql -s -U postgres -d gis "C:\Users\UserName\austria-latest.osm.pbf" --port 5432 --host localhost -W -S "C:\Users\UserName\cygwin-package\default.style"</tt>  
 und mit Enter bestätigen. Es wird nach dem Passwort aus dem ersten Schritt gefragt. Eingeben und Enter.  
 Der Import wird gestartet und dauert etwas länger.
 9. Mapnik installieren wie [hier](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#manual-instructions) beschrieben.
