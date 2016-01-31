@@ -31,6 +31,7 @@ Den Pfad zur osm.pbf.-Datei am besten in Anführungszeichen schreiben, um Proble
 <tt>osm2pgsql -s -U postgres -d gis "C:\Users\UserName\austria-lates.osm.pbf" --port 5432 --host localhost -W -S "C:\Users\UserName\cygwin-package\default.style"</tt>  
 und mit Enter bestätigen. Es wird nach dem Passwort aus dem ersten Schritt gefragt. Eingeben und Enter.  
 Der Import wird gestartet und dauert etwas länger.
+9. Mapnik installieren wie [hier](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#manual-instructions) beschrieben.
 
 
 
