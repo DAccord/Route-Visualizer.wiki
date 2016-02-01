@@ -24,8 +24,8 @@ Dort <tt>createuser -U postgres gisuser</tt> eingeben und Bestätigung mit Enter
 Im pgAdmin-Programm sollte (evtl. neu starten) nun eine zweite Datenbank mit dem Namen gis vorhanden sein, sowie ein Benutzer mit Namen gisuser angelegt worden sein.  
 Wieder mit Rechtsklick und Verbinden den Server starten.
 5. Das gezippte osm2pgsql-Paket [herunterladen](https://vanguard.houghtonassociates.com/browse/OSM-OSM2PSQL-95/artifact) und das ganze Entpacken.
-6. Daten von OSM im <tt>.osm.pbf</tt>-Format herunterladen, z. B. von [geofabrik](http://download.geofabrik.de/).  
-Zum Testen erst mal eine kleinere Region wählen, z. B. [Österreich](http://download.geofabrik.de/europe/austria.html).
+6. Daten von OSM im <tt>.osm.pbf</tt>-Format herunterladen, z. B. von [geofabrik](http://download.geofabrik.de/) oder [Mapzen](https://mapzen.com/data/metro-extracts).  
+Zum Testen erst mal eine kleinere Region wählen, z. B. [Wien](https://s3.amazonaws.com/metro-extracts.mapzen.com/vienna_austria.osm.pbf).
 7. Eine Eingabeaufforderung starten und mittels <tt>cd "Pfad"</tt> in den Pfad navigieren, wo die Datei <tt>osm2pgsql</tt> liegt (heruntergeladen bei Schritt 5).
 8. Die OSM-Daten in die Datenbank importieren:  
 <tt>osm2pgsql -s -U postgres -d gis PfadZurOSMPBFDatei --port 5432 --host localhost -W -S PfadZumStyleFile</tt>  
