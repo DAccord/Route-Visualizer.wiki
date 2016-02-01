@@ -64,6 +64,7 @@ Die Datei speichern.
 27. Eingabeaufforderung öffnen und in den mbutil-master-Ordner navigieren. <tt>python setup.py install</tt> eingeben und mit Enter bestätigen.
 28. Verschiebe die Datei aus Schritt 25 in den mbutil-master-Ordner.
 29. Extrahiere die Kacheln mit dem Befehl <tt>python mb-util NameDerMbtilesDatei Tiles</tt>. Es entsteht ein Ordner Tiles, darin sind Ordner für die vorher gewählten Zoomstufen, darin Ordner für die Spalte, darin Dateien für jede Zeile.
+30. Kacheln in *Route Visualizer* importieren, der letzte Teil für den Pfad ist <tt>{Z}\{C}\{R}.png</tt>.
 
 
 
