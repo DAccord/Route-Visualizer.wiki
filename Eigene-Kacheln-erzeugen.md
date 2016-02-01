@@ -8,6 +8,8 @@ Quellen:
 * [OSM-Wiki, Osm2pgsql](https://wiki.openstreetmap.org/wiki/Osm2pgsql)
 * [OSM bright on Github](https://github.com/mapbox/osm-bright)
 * [mb-util on Github](https://github.com/mapbox/mbutil/)
+* [Learn OSM, TileMill](http://learnosm.org/en/map-design/tilemill/)
+* [Learn OSM, Postgresql](http://learnosm.org/en/osm-data/setting-up-postgresql/)
 
 1. PostgreSQL für Windows [herunter laden](http://www.postgresql.org/download/windows/) und installieren:
   * Während der Installation wird nach einem Passwort für den Benutzer gefragt, ich habe einfach "Passwort" verwendet. Dieses Passwort merken! Das Passwort wird immer benötigt, wenn in einem der weiteren Schritte nach einem Passwort gefragt wird.
