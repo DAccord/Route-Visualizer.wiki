@@ -6,6 +6,7 @@ Quellen:
 * [OSM-Wiki, Creating your own tiles](https://wiki.openstreetmap.org/wiki/Creating_your_own_tiles)
 * [OSM-Wiki, PostGIS Installation](https://wiki.openstreetmap.org/wiki/PostGIS/Installation)
 * [OSM-Wiki, Osm2pgsql](https://wiki.openstreetmap.org/wiki/Osm2pgsql)
+* [OSM bright on Github](https://github.com/mapbox/osm-bright)
 
 1. PostgreSQL für Windows [herunter laden](http://www.postgresql.org/download/windows/) und installieren:
   * Während der Installation wird nach einem Passwort für den Benutzer gefragt, ich habe einfach "Passwort" verwendet. Dieses Passwort merken! Das Passwort wird immer benötigt, wenn in einem der weiteren Schritte nach einem Passwort gefragt wird.
@@ -32,6 +33,25 @@ Den Pfad zur osm.pbf.-Datei am besten in Anführungszeichen schreiben, um Proble
 und mit Enter bestätigen. Es wird nach dem Passwort aus dem ersten Schritt gefragt. Eingeben und Enter.  
 Der Import wird gestartet und dauert etwas länger.
 9. Mapnik installieren wie [hier](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#manual-instructions) beschrieben.
+10. [TileMill](https://www.mapbox.com/tilemill/) installieren.
+11. [OSM-Bright master](https://github.com/mapbox/osm-bright/archive/master.zip) herunter laden und entpacken.
+12. Im Zielordner von osm-bright-master (da wo die Dateien <tt>configure.py.sample</tt> etc drin sind einen Ordner <tt>shp</tt> erstellen.
+13. Die Dateien http://data.openstreetmapdata.com/simplified-land-polygons-complete-3857.zip
+und http://data.openstreetmapdata.com/land-polygons-split-3857.zip herunterladen und entpacken. Die entstehenden Dateien (land_polygons.* und simplified_land_polygons.*) in den unter Schritt 12 erstellten Ordner verschieben.
+14. [Shapeindex für Windows](http://mapnik.s3.amazonaws.com/dist/archive/shapeindex-2.2.0-win-x86_32.zip) herunter laden und entpacken.
+15. Die Datei <tt>shapeindex.exe</tt> in den <tt>shp</tt>-Ordner aus Schritt 12 verschieben.
+16. Eingabeaufforderung öffnen und in den <tt>shp</tt>-Ordner navigieren.
+17. <tt>shapeindex land_polygons.shp</tt> eingeben und bestätigen mit Enter.
+18. <tt>shapeindex simplified_land_polygons.shp</tt> eingeben und bestätigen mit Enter.
+19. Im osm-bright-master-Ordner die Datei <tt>configure.py.sample</tt> kopieren und umbenennen in <tt>configure.py</tt>. Die Datei im Editor öffnen und folgende Änderungen vornehmen:
+  * <tt>config["name"] = "OSM Bright"</tt>: Hier kannst du statt OSM Bright einen anderen Projektnamen vergeben.
+  * <tt>config["postgis"]["host"]     = "localhost"</tt>
+  * <tt>config["postgis"]["port"]     = "5432"</tt>
+  * <tt>config["postgis"]["dbname"]   = "gis"</tt>
+  * <tt>config["postgis"]["user"]     = "postgres"</tt>
+  * <tt>config["postgis"]["password"] = "Passwort"</tt>
+  * <tt>config["land-high"] = path.join(getcwd(),"shp/land_polygons.shp")</tt>
+  * <tt>config["land-low"] = path.join(getcwd(),"shp/simplified_land_polygons.shp")</tt>
 
 
 
