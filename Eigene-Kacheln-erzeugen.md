@@ -1,12 +1,13 @@
 **Diese Seite befindet sich im Aufbau.**
 
-Zusammenfassung um unter Windows OSM-Kacheln zu rendern.
+Zusammenfassung um unter Windows OSM-Kacheln zu rendern. Keine Garantie, dass alle Schritte notwendig sind und keine Garantie auf eine funktionstüchtige Anleitung. Bei mir hat es aber so funktioniert.
 
 Quellen:
 * [OSM-Wiki, Creating your own tiles](https://wiki.openstreetmap.org/wiki/Creating_your_own_tiles)
 * [OSM-Wiki, PostGIS Installation](https://wiki.openstreetmap.org/wiki/PostGIS/Installation)
 * [OSM-Wiki, Osm2pgsql](https://wiki.openstreetmap.org/wiki/Osm2pgsql)
 * [OSM bright on Github](https://github.com/mapbox/osm-bright)
+* [mb-util on Github](https://github.com/mapbox/mbutil/)
 
 1. PostgreSQL für Windows [herunter laden](http://www.postgresql.org/download/windows/) und installieren:
   * Während der Installation wird nach einem Passwort für den Benutzer gefragt, ich habe einfach "Passwort" verwendet. Dieses Passwort merken! Das Passwort wird immer benötigt, wenn in einem der weiteren Schritte nach einem Passwort gefragt wird.
@@ -49,9 +50,20 @@ und http://data.openstreetmapdata.com/land-polygons-split-3857.zip herunterladen
   * <tt>config["postgis"]["port"]     = "5432"</tt>
   * <tt>config["postgis"]["dbname"]   = "gis"</tt>
   * <tt>config["postgis"]["user"]     = "postgres"</tt>
-  * <tt>config["postgis"]["password"] = "Passwort"</tt>
+  * <tt>config["postgis"]["password"] = "Passwort"</tt> Das ist das Passwort aus Schritt 1.
   * <tt>config["land-high"] = path.join(getcwd(),"shp/land_polygons.shp")</tt>
-  * <tt>config["land-low"] = path.join(getcwd(),"shp/simplified_land_polygons.shp")</tt>
+  * <tt>config["land-low"] = path.join(getcwd(),"shp/simplified_land_polygons.shp")</tt>  
+Die Datei speichern.
+20. Eingabeaufforderung öffnen und zum Pfad von osm-bright-master navigieren. <tt>python make.py</tt> eingeben und bestätigen mit Enter.
+21. TileMill starten. Bei der Projektauswahl das Projekt mit dem Namen aus Schritt 19 öffnen. Es dauert jetzt wahrscheinlich etwas länger. Zoome dann in die Richtung von Wien. Wenn du ein Kartenbild von Wien siehst, Glückwunsch!
+22. Klicke auf den Schraubenschlüssel rechts oben. Wähle Bounds (Grenzen) so, dass innerhalb des hellen Rechtsecks nur Wien zu sehen ist (z. B. <tt>16.1472,48.0540,16.7033,48.3820</tt>). Bei Center wähle einen Punkt, der innerhalb dieses Rechtecks liegt und hänge am Schluss eine <tt>,Z</tt> an, wobei Z eine Zahl ist. Z. B. <tt>16.3,48.3000,12</tt>. Klicke unten auf Save.
+23. Klicke nun rechts oben auf Export und dann auf MBTiles. Wähle Start- und End-Zoomstufe. Am besten zum Testen so, dass ca. 100 Tiles (Kacheln) entstehen. Center und Bounds sollte von vorhin übernommen worden sein. Klicke auf Export.
+24. Es erscheint ein Overlay, in dem du den Fortschritt des Exports siehst. Wenn nicht, klicke noch mal auf Export und auf View Exports.
+25. Wenn der Export abgeschlossen ist, klicke auf Save und dann auf Save MBTiles. Merke dir den angezeigten Pfad.
+26. Downloade [mb-util](https://github.com/mapbox/mbutil/archive/master.zip) und entpacke es.
+27. Eingabeaufforderung öffnen und in den mbutil-master-Ordner navigieren. <tt>python setup.py install</tt> eingeben und mit Enter bestätigen.
+28. Verschiebe die Datei aus Schritt 25 in den mbutil-master-Ordner.
+29. Extrahiere die Kacheln mit dem Befehl <tt>python mb-util NameDerMbtilesDatei Tiles</tt>. Es entsteht ein Ordner Tiles, darin sind Ordner für die vorher gewählten Zoomstufen, darin Ordner für die Spalte, darin Dateien für jede Zeile.
 
 
 
