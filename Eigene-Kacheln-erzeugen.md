@@ -14,6 +14,8 @@ Quellen:
 
 ***
 
+## Python
+
 ## PostgreSQL und PostGIS
 1. PostgreSQL für Windows [herunter laden](http://www.postgresql.org/download/windows/) und installieren.
   * Während der Installation wird nach einem Passwort für den Benutzer postgres gefragt, ich habe einfach "Passwort" verwendet. Dieses Passwort merken! Das Passwort wird immer benötigt, wenn in einem der weiteren Schritte nach einem Passwort gefragt wird.
@@ -46,7 +48,19 @@ und mit Enter bestätigen.
 5. Der Import wird gestartet (der Import dauert möglicherweise etwas länger).
 
 ## Mapnik
-Mapnik installieren wie [hier](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#manual-instructions) beschrieben.
+1. Mapnik-Dateien [herunterladen](http://mapnik.s3.amazonaws.com/dist/v2.2.0/mapnik-win-v2.2.0.zip).
+2. Die herunter geladenen Datei entpacken und nach <tt>C:\mapnik-v2.2.0\ verschieben.
+3. Du musst jetzt Windows-Umgebungsvariablen hinzufügen. Wie du das Umgebungsvariablen-Fenster öffnest, unterscheidet sich je nach verwendeter Windows-Version. Googlen nach <tt>Windows Version Umgebungsvariablen</tt> hilft, das Fenster zu öffnen.
+  1. <tt>C:\mapnik-v2.2.0\lib</tt> der <tt>PATH</tt>-Variable hinzufügen. Wenn schon ein Pfad in der <tt>PATH</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
+  2. <tt>C:\mapnik-v2.2.0\bin</tt> der <tt>PATH</tt>-Variable hinzufügen. Wenn schon ein Pfad in der <tt>PATH</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
+  3. <tt>C:\mapnik-v2.2.0\python\2.7\site-packages</tt> zur Variable <tt>PYTHONPATH</tt> hinzufügen. Wenn schon ein Pfad in der <tt>PYTHONPATH</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
+  *Hinweis: * Ich habe die <tt>mapnik</tt>-Pfade zu der Systemvariablen <tt>PATH</tt> und zur Benutzervariablen <tt>PATH</tt> hinzugefügt, bin mir aber nicht sicher, ob man sie wirklich zu beiden hinzufügen muss.
+4. Testen der Pfad-Variablen: Öffne eine Eingabeaufforderung, gebe <tt>path</tt> ein und bestätige mit der <tt>Enter</tt>-Taste. Kontrolliere, ob <tt>C:\mapnik-v2.2.0\lib</tt> und <tt>C:\mapnik-v2.2.0\bin</tt> in der angezeigten Liste vorhanden sind.
+5. Gebe in der Eingabeaufforderung <tt>python.exe</tt> ein und bestätige mit der <tt>Enter</tt>-Taste. Tipppe dann <tt>import mapnik</tt> ein und bestätige wiederum mit der <tt>Enter</tt>-Taste. Es dauert kurz, während der Import durchgeführt wird. Wenn dann in der nächsten Zeile wieder <tt>>>></tt> steht, passt alles.
+6. Demo-Programm testen
+  1. Gehe im Explorer zu <tt>C:\mapnik-v2.2.0\demo\python</tt>.
+  2. Klicke doppelt auf <tt>rundemo.py</tt>.
+  3. Es sollten mehrere <tt>demo.\*</tt>-Dateien entstehen.
 
 ## OSM-Bright
 1. [OSM-Bright master](https://github.com/mapbox/osm-bright/archive/master.zip) herunter laden und entpacken.
