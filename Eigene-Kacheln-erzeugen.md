@@ -1,7 +1,7 @@
 Diese Seite bietet eine deutschsprachige Anleitung um unter Windows OSM-Kacheln zu rendern.
 Es besteht keine Garantie, dass alle Schritte notwendig sind und keine Garantie auf eine funktionstüchtige Anleitung. Bei mir hat es aber so funktioniert.
 
-Im Laufe der Anleitung muss mit der Eingabeaufforderung gearbeitet werden und Umgebungsvariablen müssen geändert werden. Ich übernehme keine Verantwortung für auftretende Probleme, du folgst dieser Anleitung auf eigene Gefahr.
+Im Laufe der Anleitung muss mit der Eingabeaufforderung gearbeitet werden und Umgebungsvariablen müssen geändert werden. Ich übernehme keine Verantwortung für möglicherweise auftretende Probleme, du folgst dieser Anleitung auf eigene Gefahr.
 
 Lese am besten jedes Unterkapitel komplett, bevor du mit der Abarbeitung der Arbeitsschritte beginnst.
 
