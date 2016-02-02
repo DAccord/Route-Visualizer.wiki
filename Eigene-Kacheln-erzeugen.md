@@ -10,6 +10,7 @@ Quellen:
 * [mb-util on Github](https://github.com/mapbox/mbutil/)
 * [Learn OSM, TileMill](http://learnosm.org/en/map-design/tilemill/)
 * [Learn OSM, Postgresql](http://learnosm.org/en/osm-data/setting-up-postgresql/)
+* [mapnik installation guide for windows on Github](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#manual-instructions)
 
 ***
 
