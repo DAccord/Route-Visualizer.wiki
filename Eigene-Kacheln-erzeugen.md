@@ -1,6 +1,9 @@
 **Diese Seite befindet sich im Aufbau.**
 
-Zusammenfassung um unter Windows OSM-Kacheln zu rendern. Keine Garantie, dass alle Schritte notwendig sind und keine Garantie auf eine funktionstüchtige Anleitung. Bei mir hat es aber so funktioniert.
+Zusammenfassung um unter Windows OSM-Kacheln zu rendern.
+
+Keine Garantie, dass alle Schritte notwendig sind und keine Garantie auf eine funktionstüchtige Anleitung. Bei mir hat es aber so funktioniert.
+Im Laufe der Anleitung muss mit der Eingabeaufforderung gearbeitet werden und Umgebungsvariablen müssen geändert werden. Ich übernehme keine Verantwortung für auftretende Probleme, du folgst dieser Anleitung auf eigene Gefahr.
 ***
 Quellen:
 * [OSM-Wiki, Creating your own tiles](https://wiki.openstreetmap.org/wiki/Creating_your_own_tiles)
@@ -39,6 +42,8 @@ Probiere noch einmal die Unterpunkte von "Installation testen" oben.
 <tt>createlang -U postgres plpgsql gis</tt>  
 Im pgAdmin-Programm sollte (evtl. neu starten und wieder verbinden) nun eine zweite Datenbank mit dem Namen <tt>gis</tt> vorhanden sein, sowie ein Benutzer mit Namen gisuser angelegt worden sein.
 
+*Hinweis: * Die Datenbank <tt>gis</tt> wird in den nachfolgenden Schritten gebraucht, lasse also pgAdmin geöffnet und die Datenbank verbunden.
+
 ## Daten von OSM herunterladen
 Daten von OSM im <tt>.osm.pbf</tt>-Format herunterladen, z. B. von [geofabrik](http://download.geofabrik.de/) oder [Mapzen](https://mapzen.com/data/metro-extracts).  
 Zum Testen erst mal eine kleinere Region wählen, z. B. [Wien](https://s3.amazonaws.com/metro-extracts.mapzen.com/vienna_austria.osm.pbf).
@@ -69,6 +74,8 @@ und mit Enter bestätigen.
   1. Gehe im Explorer zu <tt>C:\mapnik-v2.2.0\demo\python</tt>.
   2. Klicke doppelt auf <tt>rundemo.py</tt>.
   3. Es sollten mehrere <tt>demo.\*</tt>-Dateien entstehen.
+
+Sollten in einem der Schritte Probleme auftauchen, gibt es auf der [Mapnik-Seite](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#trouble-shooting) Trouble Shooting-Hinweise
 
 ## OSM-Bright
 1. [OSM-Bright master](https://github.com/mapbox/osm-bright/archive/master.zip) herunter laden und entpacken.
