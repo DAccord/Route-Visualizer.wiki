@@ -1,10 +1,14 @@
-**Diese Seite befindet sich im Aufbau.**
+Diese Seite bietet eine deutschsprachige Anleitung um unter Windows OSM-Kacheln zu rendern.
+Es besteht keine Garantie, dass alle Schritte notwendig sind und keine Garantie auf eine funktionstüchtige Anleitung. Bei mir hat es aber so funktioniert.
 
-Zusammenfassung um unter Windows OSM-Kacheln zu rendern.
-
-Keine Garantie, dass alle Schritte notwendig sind und keine Garantie auf eine funktionstüchtige Anleitung. Bei mir hat es aber so funktioniert.
 Im Laufe der Anleitung muss mit der Eingabeaufforderung gearbeitet werden und Umgebungsvariablen müssen geändert werden. Ich übernehme keine Verantwortung für auftretende Probleme, du folgst dieser Anleitung auf eigene Gefahr.
+
+Lese am besten jedes Unterkapitel komplett, bevor du mit der Abarbeitung der Arbeitsschritte beginnst.
+
+Beachte unbedingt die Lizenzhinweise der verwendeten Programme und die [Lizenzhinweise von OSM](https://www.openstreetmap.org/copyright/de), wenn du mit der Erstellung der Kacheln fertig bist.
+
 ***
+
 Quellen:
 * [OSM-Wiki, Creating your own tiles](https://wiki.openstreetmap.org/wiki/Creating_your_own_tiles)
 * [OSM-Wiki, PostGIS Installation](https://wiki.openstreetmap.org/wiki/PostGIS/Installation)
@@ -42,7 +46,7 @@ Probiere noch einmal die Unterpunkte von "Installation testen" oben.
 <tt>createlang -U postgres plpgsql gis</tt>  
 Im pgAdmin-Programm sollte (evtl. neu starten und wieder verbinden) nun eine zweite Datenbank mit dem Namen <tt>gis</tt> vorhanden sein, sowie ein Benutzer mit Namen gisuser angelegt worden sein.
 
-*Hinweis: * Die Datenbank <tt>gis</tt> wird in den nachfolgenden Schritten gebraucht, lasse also pgAdmin geöffnet und die Datenbank verbunden.
+**Hinweis:** Die Datenbank <tt>gis</tt> wird in den nachfolgenden Schritten gebraucht, lasse also pgAdmin geöffnet und die Datenbank verbunden.
 
 ## Daten von OSM herunterladen
 Daten von OSM im <tt>.osm.pbf</tt>-Format herunterladen, z. B. von [geofabrik](http://download.geofabrik.de/) oder [Mapzen](https://mapzen.com/data/metro-extracts).  
@@ -65,9 +69,9 @@ und mit Enter bestätigen.
   1. <tt>C:\mapnik-v2.2.0\lib</tt> der <tt>Path</tt>-Variable hinzufügen (es könnte sein, dass die Variable <tt>PATH</tt> heißt, was aber egal ist). Wenn schon ein Pfad in der <tt>Path</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
   2. <tt>C:\mapnik-v2.2.0\bin</tt> der <tt>PATH</tt>-Variable hinzufügen (es könnte sein, dass die Variable <tt>PATH</tt> heißt, was aber egal ist). Wenn schon ein Pfad in der <tt>Path</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
   3. <tt>C:\mapnik-v2.2.0\python\2.7\site-packages</tt> der <tt>Path</tt>-Variable hinzufügen (es könnte sein, dass die Variable <tt>PATH</tt> heißt, was aber egal ist). Wenn schon ein Pfad in der <tt>Path</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
-  4. <tt>C:\mapnik-v2.2.0\python\2.7\site-packages</tt> zur Systemvariablen <tt>PYTHONPATH</tt> hinzufügen. Wenn schon ein Pfad in der <tt>PYTHONPATH</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
-  *Hinweis: * Ich habe die <tt>mapnik</tt>-Pfade zu der Systemvariablen <tt>Path</tt> und zur Benutzervariablen <tt>Path</tt> hinzugefügt, bin mir aber nicht sicher, ob man sie wirklich zu beiden hinzufügen muss.
-  *Hinweis: * Wenn eine Variable nicht existiert, erstelle sie neu.
+  4. <tt>C:\mapnik-v2.2.0\python\2.7\site-packages</tt> zur Systemvariablen <tt>PYTHONPATH</tt> hinzufügen. Wenn schon ein Pfad in der <tt>PYTHONPATH</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.  
+  **Hinweis:** Ich habe die <tt>mapnik</tt>-Pfade zu der Systemvariablen <tt>Path</tt> und zur Benutzervariablen <tt>Path</tt> hinzugefügt, bin mir aber nicht sicher, ob man sie wirklich zu beiden hinzufügen muss.  
+  **Hinweis:** Wenn eine Variable nicht existiert, erstelle sie neu.
 4. Testen der Pfad-Variablen: Öffne eine Eingabeaufforderung, gebe <tt>path</tt> ein und bestätige mit der <tt>Enter</tt>-Taste. Kontrolliere, ob <tt>C:\mapnik-v2.2.0\lib</tt> und <tt>C:\mapnik-v2.2.0\bin</tt> in der angezeigten Liste vorhanden sind.
 5. Gebe in der Eingabeaufforderung <tt>python.exe</tt> ein und bestätige mit der <tt>Enter</tt>-Taste. Tipppe dann <tt>import mapnik</tt> ein und bestätige wiederum mit der <tt>Enter</tt>-Taste. Es dauert kurz, während der Import durchgeführt wird. Wenn dann in der nächsten Zeile wieder <tt>>>></tt> steht, passt alles.
 6. Demo-Programm testen
@@ -75,7 +79,7 @@ und mit Enter bestätigen.
   2. Klicke doppelt auf <tt>rundemo.py</tt>.
   3. Es sollten mehrere <tt>demo.\*</tt>-Dateien entstehen.
 
-Sollten in einem der Schritte Probleme auftauchen, gibt es auf der [Mapnik-Seite](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#trouble-shooting) Trouble Shooting-Hinweise
+Sollten in einem der Schritte Probleme auftauchen, gibt es auf der [Mapnik-Seite](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#trouble-shooting) Trouble Shooting-Hinweise.
 
 ## OSM-Bright
 1. [OSM-Bright master](https://github.com/mapbox/osm-bright/archive/master.zip) herunter laden und entpacken.
