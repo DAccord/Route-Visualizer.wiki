@@ -10,14 +10,7 @@ Beachte unbedingt die Lizenzhinweise der verwendeten Programme und die [Lizenzhi
 ***
 
 Quellen:
-* [OSM-Wiki, Creating your own tiles](https://wiki.openstreetmap.org/wiki/Creating_your_own_tiles)
-* [OSM-Wiki, PostGIS Installation](https://wiki.openstreetmap.org/wiki/PostGIS/Installation)
-* [OSM-Wiki, Osm2pgsql](https://wiki.openstreetmap.org/wiki/Osm2pgsql)
-* [OSM bright on Github](https://github.com/mapbox/osm-bright)
-* [mb-util on Github](https://github.com/mapbox/mbutil/)
-* [Learn OSM, TileMill](http://learnosm.org/en/map-design/tilemill/)
-* [Learn OSM, Postgresql](http://learnosm.org/en/osm-data/setting-up-postgresql/)
-* [mapnik installation guide for windows on Github](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#manual-instructions)
+[OSM-Wiki, Creating your own tiles](https://wiki.openstreetmap.org/wiki/Creating_your_own_tiles), [OSM-Wiki, PostGIS Installation](https://wiki.openstreetmap.org/wiki/PostGIS/Installation), [OSM-Wiki, Osm2pgsql](https://wiki.openstreetmap.org/wiki/Osm2pgsql), [OSM bright on Github](https://github.com/mapbox/osm-bright), [mb-util on Github](https://github.com/mapbox/mbutil/), [Learn OSM, TileMill](http://learnosm.org/en/map-design/tilemill/), [Learn OSM, Postgresql](http://learnosm.org/en/osm-data/setting-up-postgresql/), [mapnik installation guide for windows on Github](https://github.com/mapnik/mapnik/wiki/WindowsInstallation#manual-instructions), ...
 
 ***
 
