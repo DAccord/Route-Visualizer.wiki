@@ -15,23 +15,29 @@ Quellen:
 ***
 
 ## Python
+1. [Python 2.7](https://www.python.org/download/releases/2.7/) (MSI Installer) herunterladen und installieren.
+2. Installation testen:
+  1. Eingabeaufforderung öffnen (<tt>Windows-Taste + R</tt>, <tt>cmd</tt> eintippen und mit <tt>Enter</tt> bestätigen)
+  2. Tippe <tt>python</tt> ein und bestätige mit der <tt>Enter</tt>-Taste. Es sollte jetzt Ausgabe der Art <tt>Python 2.7.10 (default, May 23 2015, 09:40:32) ... Type "help", "copyright" ...</tt> entstehen.  
+Wenn du diese (oder eine ähnliche) Ausgabe siehst, kannst du mit dem Kapitel "PostgreSQL und PostGIS" fortfahren. Ansonsten musst Python zu den Systemvariablen hinzugefügt werden.  Wie du das Umgebungsvariablen-Fenster öffnest, unterscheidet sich je nach verwendeter Windows-Version. Googlen nach <tt>Windows-Version Umgebungsvariablen</tt> hilft, das Fenster zu öffnen.  
+Füge nun die Pfade <tt>C:\Python27\\</tt> und <tt>C:\Python27\Scripts</tt> zur Systemvariablen <tt>Path</tt> hinzu (möglicherweise heißt die Variable <tt>PATH</tt>, was aber egal ist). Beachte, dass die Pfade durch ein Semikolon <tt>;</tt> voneinander getrennt werden müssen (auch von evtl. schon vorher vorhandenen Pfaden!).  
+Probiere noch einmal die Unterpunkte von "Installation testen" oben.
 
 ## PostgreSQL und PostGIS
 1. PostgreSQL für Windows [herunter laden](http://www.postgresql.org/download/windows/) und installieren.
-  * Während der Installation wird nach einem Passwort für den Benutzer postgres gefragt, ich habe einfach "Passwort" verwendet. Dieses Passwort merken! Das Passwort wird immer benötigt, wenn in einem der weiteren Schritte nach einem Passwort gefragt wird.
+  * Während der Installation wird nach einem Passwort für den Benutzer postgres gefragt, ich habe einfach "Passwort" verwendet. Dieses Passwort merken! Das Passwort wird *immer* benötigt, wenn in einem der weiteren Schritte nach einem Passwort gefragt wird (im folgenden wird nicht immer erwähnt, ob eine Passwort-Abfrage kommt oder nicht).
   * Den Port auf 5432 und alle anderen Voreinstellungen belassen.
 2. Den PostgreSQL-Server starten. Dazu pgAdmin-Programm (wurde mit PostgreSQL installiert) öffnen, Rechtsklick auf PostgreSQL und verbinden.
 3. PostGIS herunterladen und installieren.
   * [Hier](http://download.osgeo.org/postgis/windows/) den pg-Ordner mit der höchsten Nummer öffnen und dann die richtige exe-Datei herunterladen (32 bzw. 64 Bit).
   * Bei der Installation alle Voreinstellungen belassen.
 4. Datenbank und User erstellen:
-  * Eingabeaufforderung öffnen (<tt>Windows-Taste + R</tt>, <tt>cmd</tt> eintippen und mit <tt>Enter</tt> bestätigen.
-  * Zum <tt>bin</tt>-Ordner der PostgreSQL-Installation navigieren, üblicherweise <tt>C:\Program Files\PostgreSQL\9.5\bin</tt>. Die Navigation erfolgt mit Eingabe von <tt>cd "C:\Program Files\PostgreSQL\9.5\bin"</tt> in der Eingabeaufforderung und Bestätigung mit Enter.
+  * Eingabeaufforderung öffnen und zum <tt>bin</tt>-Ordner der PostgreSQL-Installation navigieren, üblicherweise <tt>C:\Program Files\PostgreSQL\9.5\bin</tt>. Die Navigation erfolgt mit Eingabe von <tt>cd "C:\Program Files\PostgreSQL\9.5\bin"</tt> in der Eingabeaufforderung und Bestätigung mit Enter.
   * In der Eingabeaufforderung die folgenden Befehlen eingeben und nach jeder Zeile mit der <tt>Enter</tt>-Taste bestätigen. Wenn nach dem Passwort gefragt wird, das Passwort aus Schritt 1 eingeben. Während der Eingabe des Passworts werden keine Zeichen angezeigt.  
 <tt>createuser -U postgres gisuser</tt>  
 <tt>createdb -U postgres -E UTF8 -O gisuser gis</tt>  
 <tt>createlang -U postgres plpgsql gis</tt>  
-Im pgAdmin-Programm sollte (evtl. neu starten) nun eine zweite Datenbank mit dem Namen <tt>gis</tt> vorhanden sein, sowie ein Benutzer mit Namen gisuser angelegt worden sein. Wenn pgAdmin neu gestartet wurde, wieder den Server starten (Rechtsklick auf PostgreSQL, Verbinden).
+Im pgAdmin-Programm sollte (evtl. neu starten und wieder verbinden) nun eine zweite Datenbank mit dem Namen <tt>gis</tt> vorhanden sein, sowie ein Benutzer mit Namen gisuser angelegt worden sein.
 
 ## Daten von OSM herunterladen
 Daten von OSM im <tt>.osm.pbf</tt>-Format herunterladen, z. B. von [geofabrik](http://download.geofabrik.de/) oder [Mapzen](https://mapzen.com/data/metro-extracts).  
@@ -51,10 +57,12 @@ und mit Enter bestätigen.
 1. Mapnik-Dateien [herunterladen](http://mapnik.s3.amazonaws.com/dist/v2.2.0/mapnik-win-v2.2.0.zip).
 2. Die herunter geladenen Datei entpacken und nach <tt>C:\mapnik-v2.2.0\ verschieben.
 3. Du musst jetzt Windows-Umgebungsvariablen hinzufügen. Wie du das Umgebungsvariablen-Fenster öffnest, unterscheidet sich je nach verwendeter Windows-Version. Googlen nach <tt>Windows Version Umgebungsvariablen</tt> hilft, das Fenster zu öffnen.
-  1. <tt>C:\mapnik-v2.2.0\lib</tt> der <tt>PATH</tt>-Variable hinzufügen. Wenn schon ein Pfad in der <tt>PATH</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
-  2. <tt>C:\mapnik-v2.2.0\bin</tt> der <tt>PATH</tt>-Variable hinzufügen. Wenn schon ein Pfad in der <tt>PATH</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
-  3. <tt>C:\mapnik-v2.2.0\python\2.7\site-packages</tt> zur Variable <tt>PYTHONPATH</tt> hinzufügen. Wenn schon ein Pfad in der <tt>PYTHONPATH</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
-  *Hinweis: * Ich habe die <tt>mapnik</tt>-Pfade zu der Systemvariablen <tt>PATH</tt> und zur Benutzervariablen <tt>PATH</tt> hinzugefügt, bin mir aber nicht sicher, ob man sie wirklich zu beiden hinzufügen muss.
+  1. <tt>C:\mapnik-v2.2.0\lib</tt> der <tt>Path</tt>-Variable hinzufügen (es könnte sein, dass die Variable <tt>PATH</tt> heißt, was aber egal ist). Wenn schon ein Pfad in der <tt>Path</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
+  2. <tt>C:\mapnik-v2.2.0\bin</tt> der <tt>PATH</tt>-Variable hinzufügen (es könnte sein, dass die Variable <tt>PATH</tt> heißt, was aber egal ist). Wenn schon ein Pfad in der <tt>Path</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
+  3. <tt>C:\mapnik-v2.2.0\python\2.7\site-packages</tt> der <tt>Path</tt>-Variable hinzufügen (es könnte sein, dass die Variable <tt>PATH</tt> heißt, was aber egal ist). Wenn schon ein Pfad in der <tt>Path</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
+  4. <tt>C:\mapnik-v2.2.0\python\2.7\site-packages</tt> zur Systemvariablen <tt>PYTHONPATH</tt> hinzufügen. Wenn schon ein Pfad in der <tt>PYTHONPATH</tt>-Variable steht, musst du den neuen Pfad mit einem Semikolon <tt>;</tt> vom vorherigen abtrennen.
+  *Hinweis: * Ich habe die <tt>mapnik</tt>-Pfade zu der Systemvariablen <tt>Path</tt> und zur Benutzervariablen <tt>Path</tt> hinzugefügt, bin mir aber nicht sicher, ob man sie wirklich zu beiden hinzufügen muss.
+  *Hinweis: * Wenn eine Variable nicht existiert, erstelle sie neu.
 4. Testen der Pfad-Variablen: Öffne eine Eingabeaufforderung, gebe <tt>path</tt> ein und bestätige mit der <tt>Enter</tt>-Taste. Kontrolliere, ob <tt>C:\mapnik-v2.2.0\lib</tt> und <tt>C:\mapnik-v2.2.0\bin</tt> in der angezeigten Liste vorhanden sind.
 5. Gebe in der Eingabeaufforderung <tt>python.exe</tt> ein und bestätige mit der <tt>Enter</tt>-Taste. Tipppe dann <tt>import mapnik</tt> ein und bestätige wiederum mit der <tt>Enter</tt>-Taste. Es dauert kurz, während der Import durchgeführt wird. Wenn dann in der nächsten Zeile wieder <tt>>>></tt> steht, passt alles.
 6. Demo-Programm testen
