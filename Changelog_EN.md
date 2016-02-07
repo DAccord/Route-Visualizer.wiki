@@ -1,3 +1,9 @@
+## [v0.3.1-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.3.1-beta)
+* Bug Fixes:
+  * "Save Layers Separately" works now as expected.
+
+This release closes issue #28.
+
 ## [v0.3.0-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.3.0-beta)
 * New Features:
   * Zoom Wizard
