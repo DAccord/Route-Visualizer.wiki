@@ -1,3 +1,7 @@
+## [v0.3.1-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.3.1-beta)
+* Bug-Fixes:
+  * "Ebenen separat speichern" arbeitet nun wie vorgesehen
+
 ## [v0.3.0-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.3.0-beta)
 * Neue Funktionen:
   * Zoom-Assistent
