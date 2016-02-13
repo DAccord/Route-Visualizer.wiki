@@ -11,4 +11,6 @@ Kacheln von [maps-for-free.com](http://maps-for-free.com/).
 ### Animierte GIF-Dateien (coming soon)
 ![Bild 1](https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_infinite.gif)![Bild 2](https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_once.gif)
 
-Beide Bilder Zoomstufe 9 mit Kacheln Relief, Water und Admin von [maps-for-free.com](http://maps-for-free.com/). Schmale Bildseite 500 px. Größere Stepsize als im Video (d.h. es werden weniger Bilder benötigt). Bild 1 (links) wiederholt die Animation unendlich oft, Bild 2 (rechts) nur einmal (neu laden um die Animation nochmal zu beginnen). Abstand zwischen den einzelnen Bildern 6/100 Sekunden.
+Beide Bilder Zoomstufe 9 mit Kacheln Relief, Water und Admin von [maps-for-free.com](http://maps-for-free.com/). Schmale Bildseite 400 px. Größere Stepsize als im Video (d.h. es werden weniger Bilder als im Video verwendet, nur jedes 50.). Bild 1 (links) wiederholt die Animation unendlich oft, Bild 2 (rechts) nur einmal (neu laden um die Animation nochmal zu beginnen). Abstand zwischen den einzelnen Bildern 6/100 Sekunden.
+
+Die Darstellung kann je nach verwendetem Browser abweichen.
