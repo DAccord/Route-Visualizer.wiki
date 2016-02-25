@@ -1,3 +1,5 @@
+This is a small collection of images produced with *Route Visualizer*. To view an image in full size, just click on it.
+
 ### Simple Image
 Sample <tt>jpg</tt> image (zoom level 8, layers Relief, Water and Admin from [maps-for-free.com](http://maps-for-free.com/)): 
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.jpg"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.jpg"/></a>
@@ -27,7 +29,7 @@ Here the route in Italy is plotted first, then the route in Croatia. The route i
 Again, the route in Italy is plotted first, then the route in Croatia. However, the italian route is not visible anymore when the croatian route is plotted.  
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/InRow_NoHold.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/InRow_NoHold.gif" alt="Bild 2"></a>
 
-Here both routes are drawn simoultaneously.
+Here both routes are drawn simoultaneously.  
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif" alt="Bild 3"></a>
 
-Of course the repetition number (like in the [example above]()) can be changed. Furthermore single images can be exported as well, to produce a video as [described above]().
+Of course the repetition number (like in the [example above](https://github.com/DAccord/Route-Visualizer/wiki/Samples#simple-gifs)) can be changed. Furthermore single images can be exported as well, to produce a video as [described above](https://github.com/DAccord/Route-Visualizer/wiki/Samples#video).
