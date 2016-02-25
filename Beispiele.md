@@ -8,9 +8,22 @@ Es wurden Einzelbilder des Films als jpg-Dateien aus *Route Visualizer* gespeich
 Kacheln von [maps-for-free.com](http://maps-for-free.com/).
 
 ### Animierte GIF-Dateien (coming soon)
+#### Einfache GIFs
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_infinite.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_infinite.gif" alt="Bild 1" width="300"></a>
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_once.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_once.gif" alt="Bild 2" width="300"></a>
 
 Beide Bilder Zoomstufe 9 mit Kacheln Relief, Water und Admin von [maps-for-free.com](http://maps-for-free.com/). Schmale Bildseite 400 px (Anzeigebreite nur 300 px). Größere Stepsize als im Video (d.h. es werden weniger Bilder als im Video verwendet, nur jedes 50.). Bild 1 (links) wiederholt die Animation unendlich oft, Bild 2 (rechts) nur einmal (neu laden um die Animation nochmal zu beginnen). Abstand zwischen den einzelnen Bildern 6/100 Sekunden.
 
 Die Darstellung kann je nach verwendetem Browser abweichen.
+
+#### GIFs mit mehreren Routen
+Die drei folgenden Bilder wurden mit den Kacheln Admin, Relief und Water von [maps-for-free.com](http://maps-for-free.com/) auf Zoomstufe 8 mit einer Bildgröße von 400 px x 400 px erzeugt. Stepsize 50, Abstand zwischen den einzelnen Bildern 6/100 Sekunden.
+
+Hier wird zuerst die Route in Italien gezeichnet, dann die in Kroatien. Die Route in Italien bleibt bestehen, während die Kroatien-Route gezeichnet wird.  
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/InRow_Hold.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/InRow_Hold.gif" alt="Bild 1"></a>
+
+Auch hier wird die Route in Italien zuerst gezeichnet, dann die in Kroatien. Allerdings wird die Route in Italien nicht mehr angezeigt, wenn die Route in Kroatien gezeichnet wird.  
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/InRow_NoHold.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/InRow_NoHold.gif" alt="Bild 2"></a>
+
+Hier werden beide Routen gleichzeitig gezeichnet.  
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif" alt="Bild 3"></a>
