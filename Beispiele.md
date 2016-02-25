@@ -4,12 +4,14 @@ Die folgenden Bilder zeigen, was mit *Route Visualizer* möglich ist. Jedes Bild
 Beispielbild als <tt>jpg</tt>-Datei (Zoomstufe 8 mit Kacheln Relief, Water und Admin von [maps-for-free.com](http://maps-for-free.com/)): 
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.jpg"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.jpg"/></a>
 
-### Video (coming soon)
+### Video 
+#### (coming soon)
 [Link zum Video](https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Video/Video.mp4) (6 MB), evtl. Rechtsklick und "Ziel speichern unter" oder ähnlich.  
 Es wurden Einzelbilder des Films als jpg-Dateien aus *Route Visualizer* gespeichert (schmale Seite 500 px), in [Windows Movie Maker](http://windows.microsoft.com/de-at/windows/movie-maker) importiert und als Film exportiert. Anzeigedauer pro Einzelbild: 0,03 Sekunden (d.h. ca. 33 Frames pro Sekunde). Movie Maker reduziert beim Export leider die Qualität der Bilder.  
 Kacheln von [maps-for-free.com](http://maps-for-free.com/).
 
-### Animierte GIF-Dateien (coming soon)
+### Animierte GIF-Dateien 
+#### (coming soon)
 #### Einfache GIFs
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_infinite.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_infinite.gif" alt="Bild 1" width="300"></a>
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_once.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_once.gif" alt="Bild 2" width="300"></a>
@@ -30,4 +32,4 @@ Auch hier wird die Route in Italien zuerst gezeichnet, dann die in Kroatien. All
 Hier werden beide Routen gleichzeitig gezeichnet.  
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif" alt="Bild 3"></a>
 
-Natürlich kann auch hier die Wiederholungszahl, wie [im vorigen Beispiel](https://github.com/DAccord/Route-Visualizer/wiki/Beispiele#einfache-gifs), geändert werden.
+Natürlich kann auch hier die Wiederholungszahl, wie [im vorigen Beispiel](https://github.com/DAccord/Route-Visualizer/wiki/Beispiele#einfache-gifs), geändert werden. Außerdem können die Bilder auch einzeln zur Videoerstellung wie [weiter oben](https://github.com/DAccord/Route-Visualizer/wiki/Beispiele#video) erklärt, exportiert werden.
