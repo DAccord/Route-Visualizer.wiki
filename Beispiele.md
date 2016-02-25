@@ -30,4 +30,4 @@ Auch hier wird die Route in Italien zuerst gezeichnet, dann die in Kroatien. All
 Hier werden beide Routen gleichzeitig gezeichnet.  
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif" alt="Bild 3"></a>
 
-Natürlich kann auch hier die Wiederholungszahl, wie im vorigen Beispiel, geändert werden.
+Natürlich kann auch hier die Wiederholungszahl, wie [im vorigen Beispiel](https://github.com/DAccord/Route-Visualizer/wiki/Beispiele#einfache-gifs), geändert werden.
