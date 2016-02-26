@@ -1,7 +1,7 @@
 Hier findet die Hauptarbeit des Programmes statt.
 
 ## Route
-Um eine Datei zur Route hinzuzufügen, auf das gelbe Plus-Symbol. Es öffnet sich ein Dialog in dem du eine oder mehrere Dateien auswählen kannst. Markiere eine oder mehrere Zeilen und klicken auf den Stift, um die Werte für die gewählten Dateien zu ändern. Halte die Maus über die Spaltenköpfe, um die Abkürzungen erklärt zu bekommen.  
+Um eine Datei zur Route hinzuzufügen, klicke auf das gelbe Plus-Symbol. Es öffnet sich ein Dialog in dem du eine oder mehrere Dateien auswählen kannst. Markiere eine oder mehrere Zeilen und klicken auf den Stift, um die Werte für die gewählten Dateien zu ändern. Halte die Maus über die Spaltenköpfe, um die Abkürzungen erklärt zu bekommen.  
 Alternativ kannst du auch kml- oder gpx-Dateien aus dem Explorer in die Tabelle ziehen.
 
 Wenn die importierte Datei mit einem relativen Pfad zur *Route Visualizer*-Datei dargestellt werden kann, wird der Pfad in der Routen-Tabelle so dargestellt.
