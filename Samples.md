@@ -1,8 +1,12 @@
 This is a small collection of images produced with *Route Visualizer*. To view an image in full size, just click on it.
 
-### Simple Image
+### Simple image
 Sample <tt>jpg</tt> image (zoom level 8, layers Relief, Water and Admin from [maps-for-free.com](http://maps-for-free.com/)): 
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.jpg"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.jpg"/></a>
+
+### Simple image with route transparency
+Sample <tt>jpg</tt> image (zoom level 8, layers Relief, Water and Admin from [maps-for-free.com](http://maps-for-free.com/)): 
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Transparency.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Transparency.png"/></a>
 
 ### Video
 #### coming soon
