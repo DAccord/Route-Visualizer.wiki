@@ -24,3 +24,5 @@
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Create-Own-Tiles">Create Own Tiles</a>  
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Installation">Installation</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Installation_EN">Installation EN</a>
+<a href="https://github.com/DAccord/Route-Visualizer/wiki/Beispiele">Beispiele</a> | 
+<a href="https://github.com/DAccord/Route-Visualizer/wiki/Samples">Samples</a>
