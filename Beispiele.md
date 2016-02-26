@@ -4,6 +4,11 @@ Die folgenden Bilder zeigen, was mit *Route Visualizer* möglich ist. Jedes Bild
 Beispielbild als <tt>jpg</tt>-Datei (Zoomstufe 8 mit Kacheln Relief, Water und Admin von [maps-for-free.com](http://maps-for-free.com/)): 
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.jpg"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.jpg"/></a>
 
+### Einfaches Bild mit Transparenz
+(coming soon)
+Beispielbild als <tt>png</tt>-Datei (Zoomstufe 8 mit Kacheln Relief, Water und Admin von [maps-for-free.com](http://maps-for-free.com/)): 
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Transparency.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Transparency.png"/></a>
+
 ### Video 
 #### (coming soon)
 [Link zum Video](https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Video/Video.mp4) (6 MB), evtl. Rechtsklick und "Ziel speichern unter" oder ähnlich.  
