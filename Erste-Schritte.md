@@ -13,7 +13,7 @@ Hiermit können die Routen animiert gespeichert werden. Es stehen "Einzelne Date
 #### Einzelne Dateien
 Hiermit werden Einzelbilder, die nachträglich mit weiterer Software zu einem Video zusammengefügt werden können, gespeichert. Die Vorgehensweise ist [hier](https://github.com/DAccord/Route-Visualizer/wiki/Beispiele#video) beschrieben.
 #### GIF
-Hiermit wird ein animierts GIF-Bild erstellt, ähnlich wie in [diesem Beispiel](https://github.com/DAccord/Route-Visualizer/wiki/Beispiele#animierte-gif-dateien).
+Hiermit wird ein animierts GIF-Bild erstellt, ähnlich wie in [diesen Beispielen](https://github.com/DAccord/Route-Visualizer/wiki/Beispiele#animierte-gif-dateien).
 
 
 ## Größen ändern
