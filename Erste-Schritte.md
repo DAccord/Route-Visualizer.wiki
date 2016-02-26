@@ -6,7 +6,7 @@ Erzeugt eine Vorschau der Karte mit den gewählten Routen. In Blau wird ein Rast
 Hiermit speicherst du die Karte als Bild auf deiner Festplatte. Verschiedene Formate (bmp, gif, jpeg, png, tiff) stehen zur Auswahl.
 
 ### Karte &ndash; Ebenen separat speichern
-Mit diesem Menüpunkt werden die einzelnen Ebenen der Karte als separate png-Datei gespeichert. Wahlweise können die einzelnen Routen ebenso in separaten Dateien gespeichert oder in einer Datei zusammengefasst werden. Die entstandenen Dateien können in einem Bildbearbeitungsprogramm geladen und nachbearbeitet werden.
+Mit diesem Menüpunkt werden die einzelnen Ebenen der Karte als separate <tt>png</tt>- oder <tt>tif</tt>-Dateien gespeichert (da diese Formate Transparenz unterstützen). Wahlweise können die einzelnen Routen ebenso in separaten Dateien gespeichert oder in einer Datei zusammengefasst werden. Die entstandenen Dateien können in einem Bildbearbeitungsprogramm geladen und nachbearbeitet werden.
 
 ### Karte &ndash; Animation
 Hiermit können die Routen animiert gespeichert werden. Es stehen "Einzelne Dateien" und "GIF" zur Auswahl.
