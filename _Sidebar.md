@@ -12,7 +12,7 @@
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Ein-Fehler-ist-aufgetreten">Fehlerbehandlung</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/An-Error-Occured">Error Handling</a>  
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Fragen-und-Antworten">Fragen und Antworten</a> | 
-<a href="https://github.com/DAccord/Route-Visualizer/wiki/Fragen-und-Antworten">Questions and Answers</a>  
+<a href="https://github.com/DAccord/Route-Visualizer/wiki/Questions-and-Answers">Questions and Answers</a>  
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Systemvoraussetzungen">Systemvoraussetzungen</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/System-Requirements">System Requirements</a>  
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Changelog">Changelog</a> | 
