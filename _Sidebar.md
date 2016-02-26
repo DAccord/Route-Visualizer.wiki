@@ -8,8 +8,6 @@
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/The-Layers-Tab">The Layers Tab</a>  
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Zoom-Assistent">Zoom-Assistent</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Zoom-Wizard">Zoom Wizard</a>  
-<a href="https://github.com/DAccord/Route-Visualizer/wiki/Routen-Tabelle-bearbeiten">Routen-Tabelle bearbeiten</a> | 
-<a href="https://github.com/DAccord/Route-Visualizer/wiki/Edit-Route-Table">Edit the Route Table</a>
 ***
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Ein-Fehler-ist-aufgetreten">Fehlerbehandlung</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/An-Error-Occured">Error Handling</a>  
