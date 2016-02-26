@@ -33,3 +33,12 @@ Here both routes are drawn simoultaneously.
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Together.gif" alt="Bild 3"></a>
 
 Of course the repetition number (like in the [example above](https://github.com/DAccord/Route-Visualizer/wiki/Samples#simple-gifs)) can be changed. Furthermore single images can be exported as well, to produce a video as [described above](https://github.com/DAccord/Route-Visualizer/wiki/Samples#video).
+
+### Maps with tiles directly from the internet
+#### (coming soon)
+All images zoom value 7, image size 500 px x 750 px. Image size here in the Wiki 300 px x 450 px. Tiles from (in the order of appearence) from [Carto DB Light](https://cartodb.com/basemaps), [Mapquest OSM](http://www.openstreetmap.org/#map=5/51.500/-0.100&layers=Q), [Mapquest Satellite](http://www.mapquest.com/?satellite=true), [OSM Carto](http://www.openstreetmap.org/#map=5/51.495/-5.581), [Thunderforest Landscape](http://thunderforest.com/maps/landscape/).  
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/CartoDBLight.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/CartoDBLight.png" alt="Bild 2" width="300"></a>
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Mapquest_OSM.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Mapquest_OSM.png" alt="Bild 2" width="300"></a>
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Mapquest_Sat.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Mapquest_Sat.png" alt="Bild 2" width="300"></a>
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/OSM_Carto.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/OSM_Carto.png" alt="Bild 2" width="300"></a>
+<a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Thunderforest_Landscape.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Thunderforest_Landscape.png" alt="Bild 2" width="300"></a>
