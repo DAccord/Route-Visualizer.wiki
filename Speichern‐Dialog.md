@@ -1,7 +1,7 @@
 Diese Seite erklärt die einzelnen Einstellmöglichkeiten für den Speicher-Dialog. Abhängig davon, wie man die Karte speichern möchte, werden verschiedene Punkte angezeigt.
 
 ### Aktuelle Position
-Während der Animation wird die aktuelle Position mit einem gefüllten Kreis in der gewählten Farbe und dem gewählten Durchmesser angezeigt. Der Effekt ist [in diesem Bild](https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_infinite.gif) zu erkennen (rot).
+Während der Animation wird die aktuelle Position mit einem gefüllten Kreis in der gewählten Farbe und dem gewählten Durchmesser angezeigt. Der Effekt ist [in diesem Bild](https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_infinite.gif) zu erkennen (aktuelle Position in rot).
 
 ### Bildgröße
 Hiermit kannst du die Bildgröße wählen. Wähle entweder "Höhe" oder "Breite" und gib einen Wert ein. Die zweite Bildseite wird dann so gewählt, dass das Bildverhältnis korrekt ist. Setze den Wert Null, um die Originalgröße zu verwednen.
