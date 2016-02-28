@@ -23,4 +23,4 @@ Ihr könnt die Proportionen der einzelnen Bereiche innerhalb des Progrmamfenster
 
 ***
 
-Weiter geht es [hier](https://github.com/DAccord/Route-Visualizer/wiki/Der-Route-Visualizer-Tab)
+Weiter geht es [hier](https://github.com/DAccord/Route-Visualizer/wiki/Der-Route-Visualizer%E2%80%90Tab)
