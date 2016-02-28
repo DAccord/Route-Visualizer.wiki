@@ -20,4 +20,4 @@ Nachdem du auf den "Wechseln"-Button geklickt hast, kannst du selbst die minimal
 
 ***
 
-Weiter geht es [hier](https://github.com/DAccord/Route-Visualizer/wiki/Der-Ebenen-Tab)
+Weiter geht es [hier](https://github.com/DAccord/Route-Visualizer/wiki/Der-Ebenen%E2%80%90Tab)
