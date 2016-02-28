@@ -2,7 +2,7 @@
 ***
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Erste-Schritte">Erste Schritte</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/First-Steps">First Steps</a>  
-<a href="https://github.com/DAccord/Route-Visualizer/wiki/Der-Route-Visualizer-Tab">Der Route-Visualier-Tab</a> | 
+<a href="https://github.com/DAccord/Route-Visualizer/wiki/Der-Route-Visualizer%E2%80%90Tab">Der Route-Visualier-Tab</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/The-Route-Visualizer-Tab">The Route Visualizer Tab</a>  
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/Der-Ebenen-Tab">Der Ebenen-Tab</a> | 
 <a href="https://github.com/DAccord/Route-Visualizer/wiki/The-Layers-Tab">The Layers Tab</a>  
