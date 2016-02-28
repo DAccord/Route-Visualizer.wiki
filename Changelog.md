@@ -1,3 +1,18 @@
+## v0.4.0-beta (coming soon)
+* Neue Funktionen:
+  * Animationen: Routen können als GIFs und Einzelbilder der Animation gespeichert werden.
+  * Statt {R} und {C} kann jetzt auch {x} und {y} verwendet werden. Groß-/Kleinschreibung egal
+  * Änderungen beim Hinzufügen, Ändern und Löschen von Routen-Dateien
+  * Beim Schließen werden jetzt Einstellungen gespeichert und beim Start wiederhergestellt
+  * Beim Speichern kann jetzt die Bildgröße angegeben werden.
+  * Linien in den Karten sind jetzt anti aliased.
+  * Kann nun auch ohne vorherigen Download von Kacheln verwendet werden.
+* Bug-Fixes:
+  * Fehlerbehebung bezüglich der Limitierung von absoluten/relativen Kachel-Indizes
+  * Eine leere Zeile kann nicht mehr dupliziert werden (Zoom-Tabelle)
+  * Transparenz funktioniert jetzt
+
+
 ## [v0.3.1-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.3.1-beta)
 * Bug-Fixes:
   * "Ebenen separat speichern" arbeitet nun wie vorgesehen
