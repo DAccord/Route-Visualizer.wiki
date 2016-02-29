@@ -1,5 +1,5 @@
 *Route Visualizer*-Veröffentlichungen ([hier einzusehen](https://github.com/DAccord/Route-Visualizer/releases)) werden seit Version 0.3.0.0-beta in verschiedenen Formaten angeboten. Diese Seite soll dir helfen, die für dich passende Datei herunter zu laden.  
-Wenn du von einer älteren *Route Visualizer*-Version upgradest, beachte die Hinweise am [Ende dieser Seite](Datei <tt>Data.xml</tt>).
+Wenn du von einer älteren *Route Visualizer*-Version upgradest, beachte die Hinweise am [Ende dieser Seite](https://github.com/DAccord/Route-Visualizer/wiki/Installation#upgrade-einer-alten-route-visualizer-version).
 
 ## Route_Visualizer_SFX.exe
 Der Download dieser Datei wird für alle Anwender empfohlen, da der Umgang damit am einfachsten ist.  
