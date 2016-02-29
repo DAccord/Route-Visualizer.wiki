@@ -1,4 +1,4 @@
-## v0.4.0-beta (coming soon)
+## [v0.4.0-beta](https://github.com/DAccord/Route-Visualizer/releases/tag/v0.4.0-beta)
 * Neue Funktionen:
   * Animationen: Routen können als GIFs und Einzelbilder der Animation gespeichert werden.
   * Statt {R} und {C} kann jetzt auch {x} und {y} verwendet werden. Groß-/Kleinschreibung egal
