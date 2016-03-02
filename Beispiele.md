@@ -5,18 +5,15 @@ Beispielbild als <tt>png</tt>-Datei (Zoomstufe 8 mit Kacheln Relief, Water und A
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Testbild.png"/></a>
 
 ### Einfaches Bild mit Transparenz
-(coming soon)  
 Beispielbild als <tt>png</tt>-Datei (Zoomstufe 8 mit Kacheln Relief, Water und Admin von [maps-for-free.com](http://maps-for-free.com/)):  
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Transparency.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Transparency.png"/></a>
 
 ### Video 
-#### (coming soon)
 [Link zum Video](https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Video/Video.mp4) (6 MB), evtl. Rechtsklick und "Ziel speichern unter" oder ähnlich.  
 Es wurden Einzelbilder des Films als jpg-Dateien aus *Route Visualizer* gespeichert (schmale Seite 500 px), in [Windows Movie Maker](http://windows.microsoft.com/de-at/windows/movie-maker) importiert und als Film exportiert. Anzeigedauer pro Einzelbild: 0,03 Sekunden (d.h. ca. 33 Frames pro Sekunde). Movie Maker reduziert beim Export leider die Qualität der Bilder.  
 Kacheln von [maps-for-free.com](http://maps-for-free.com/).
 
 ### Animierte GIF-Dateien 
-#### (coming soon)
 #### Einfache GIFs
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_infinite.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_infinite.gif" alt="Bild 1" width="300"></a>
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_once.gif"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Animation_once.gif" alt="Bild 2" width="300"></a>
@@ -40,7 +37,6 @@ Hier werden beide Routen gleichzeitig gezeichnet.
 Natürlich kann auch hier die Wiederholungszahl, wie [im vorigen Beispiel](https://github.com/DAccord/Route-Visualizer/wiki/Beispiele#einfache-gifs), geändert werden. Außerdem können die Bilder auch einzeln zur Videoerstellung wie [weiter oben](https://github.com/DAccord/Route-Visualizer/wiki/Beispiele#video) erklärt, exportiert werden.
 
 ### Karten mit Kacheln direkt aus dem Internet
-#### (coming soon)
 Alle Bilder Zoomstufe 7, Bildgröße 500 px x 750 px, Anzeigegröße hier im Wiki 300 px x 450 px. Kacheln der Reihe nach [Carto DB Light](https://cartodb.com/basemaps), [Mapquest OSM](http://www.openstreetmap.org/#map=5/51.500/-0.100&layers=Q), [Mapquest Satellite](http://www.mapquest.com/?satellite=true), [OSM Carto](http://www.openstreetmap.org/#map=5/51.495/-5.581), [Thunderforest Landscape](http://thunderforest.com/maps/landscape/).  
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/CartoDBLight.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/CartoDBLight.png" alt="Bild 2" width="300"></a>
 <a href="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Mapquest_OSM.png"><img src="https://raw.githubusercontent.com/DAccord/Route-Visualizer/master/Route%20Visualizer/Help/Images/Mapquest_OSM.png" alt="Bild 2" width="300"></a>
